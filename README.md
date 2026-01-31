@@ -1,5 +1,5 @@
 ## Howdy 👋
-**I'm Eldho K Paul** - a seasoned Senior Software Engineer with over 4 years of specialized expertise in building robust web applications using Vue.js.
+**I'm Eldho K Paul** - Software Engineer with 6 years of specialized expertise in building robust web applications using Vue.js.
 
 - 🚀 Front-end Web Developer. [Click me](https://eldhokpaul.netlify.app/)
 - 🔭 I’m currently working on [Vue.js](https://vuejs.org/), [TypeScript](https://www.typescriptlang.org/)
